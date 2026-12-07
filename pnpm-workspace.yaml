@@ -3,10 +3,6 @@ packages:
   - apps/*
   - packages/*
 
-onlyBuiltDependencies:
-  - esbuild
-
-
 # Supply-chain security (migrated from .npmrc 2026-05-07)
 minimumReleaseAge: 2880
 minimumReleaseAgeExclude:
@@ -30,33 +26,7 @@ minimumReleaseAgeExclude:
   - '@laststance/react-next-eslint-plugin'
 verifyStoreIntegrity: true
 
-# Safe Chain rejects 11.0.9 until its minimum package age has elapsed.
 overrides:
-  minimatch@^11.0.0: 11.0.8
-  # Align the entire ESLint TypeScript parser family to the latest age-eligible release.
-  typescript-eslint: 8.72.2
-  '@typescript-eslint/parser': 8.72.2
-  '@typescript-eslint/project-service': 8.72.2
-  '@typescript-eslint/scope-manager': 8.72.2
-  '@typescript-eslint/tsconfig-utils': 8.72.2
-  '@typescript-eslint/types': 8.72.2
-  '@typescript-eslint/typescript-estree': 8.72.2
-  '@typescript-eslint/visitor-keys': 8.72.2
-  # These releases also satisfy the Safe Chain 48-hour download policy.
-  lucide-react: 1.73.0
-  csstype: 3.2.3
-  baseline-browser-mapping: 2.11.37
-  ignore@^7.0.0: 7.0.14
-  rollup@^4.0.0: 4.68.3
-  # Safe Chain rejects 5.1.0 until its minimum package age has elapsed.
-  brace-expansion@^5: 5.0.13
-  # Safe Chain rejects 26.6.7 until its minimum package age has elapsed.
-  '@types/node': 26.6.6
-  # Safe Chain rejects 19.3.1 until its minimum package age has elapsed.
-  '@types/react': 19.3.0
-  # Safe Chain rejects 11.0.6 until its minimum package age has elapsed.
-  '@octokit/endpoint': 11.0.5
-  # Safe Chain rejects 1.0.30001828 until its minimum package age has elapsed.
-  caniuse-lite: 1.0.30001827
-  # Safe Chain rejects 6.2.5 until its minimum package age has elapsed.
-  tinybench: 6.2.4
+  # mocha 12.0.3 still resolves vulnerable glob 13 / minimatch 10 releases.
+  glob@^13.0.0: 14.0.7
+  minimatch@^10.2.2: 11.0.10
