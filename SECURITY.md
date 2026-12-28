@@ -1,9 +1,15 @@
 # Security Policy
 
-## Supported Versions
+## Report a vulnerability
 
-Only the latest published version will receive security updates.
+Please do not open a public issue. Report it privately on GitHub: [Report a vulnerability](https://github.com/laststance/react-next-eslint-plugin/security/advisories/new).
 
-## Reporting a Vulnerability
+Helpful details:
 
-Please email security@laststance.io (replace with a valid contact). We will acknowledge your report within 48 hours and aim to provide a fix within 14 days. Do not publicly disclose the issue until we have released a fix.
+- the version of the `@laststance/react-next-eslint-plugin` npm package
+- what an attacker can do, and what they need for it
+- steps to reproduce
+
+## Supported versions
+
+Only the latest release on npm gets security fixes. Please update before you report.
